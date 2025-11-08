@@ -1,0 +1,72 @@
+# .gitignore for Django Project
+
+# Python
+
+**pycache**/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.pdb
+
+# Virtual Environment
+
+venv/
+ENV/
+env/
+
+# Django stuff
+
+*.log
+*.pot
+*.pyc
+*.mo
+*.sqlite3
+*.pyc
+*.db
+/staticfiles/
+media/
+
+# VSCode
+
+.vscode/
+
+# Mac
+
+.DS_Store
+
+# JetBrains IDEs
+
+.idea/
+
+# ENV files
+
+.env
+
+# Pytest cache
+
+.pytest_cache/
+
+# mypy cache
+
+.mypy_cache/
+
+# Coverage reports
+
+htmlcov/
+.coverage
+coverage.xml
+
+# Celery beat schedule file
+
+celerybeat-schedule
+
+# node_modules (if using npm/yarn)
+
+node_modules/
+
+# Other
+
+*.bak
+*.swp
+*.swo
